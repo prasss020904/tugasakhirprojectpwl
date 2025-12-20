@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Waktu pembuatan: 20 Des 2025 pada 06.06
+-- Waktu pembuatan: 20 Des 2025 pada 17.51
 -- Versi server: 10.4.22-MariaDB
 -- Versi PHP: 7.3.33
 
@@ -101,14 +101,14 @@ INSERT INTO `menu` (`id`, `name`, `description`, `price`, `stock`, `poster`, `cr
 (42, 'aliquid', 'Quo iste sunt illum sunt nisi accusantium.', '16545.10', 65, NULL, NULL, NULL),
 (45, 'perferendis', 'Ratione consequatur odit maxime quam maxime.', '33361.73', 181, NULL, NULL, NULL),
 (46, 'rerum', 'Saepe ipsum asperiores est itaque.', '41221.44', 138, NULL, NULL, NULL),
-(54, 'nasi b2 campur', 'haram cuyyy', '15000.00', 2041, '1762914573-nasi b2.2.jpeg', '2025-11-10 04:58:07', '2025-11-11 19:29:33'),
 (55, 'sate padang', 'pedes', '10000.00', 2321, '1763568038-sate padang.jpeg', '2025-11-19 09:00:38', '2025-11-19 21:31:30'),
 (56, 'ayam gerpek', 'walao', '10000.00', 201230131, '1765187219-download.jpeg', '2025-12-08 02:46:59', '2025-12-08 02:46:59'),
 (58, 'ayam goreng', 'asin', '12000.00', 254, '1765783651-ayam geprek.jpg', '2025-12-08 02:59:03', '2025-12-15 00:27:31'),
 (59, 'nasi bakmoy', 'enak', '40943.00', 1273, '1765783692-nasi bakmoy.jpg', '2025-12-15 00:28:13', '2025-12-15 00:28:13'),
 (60, 'nasi bakar', 'nasi bakar pedas', '21345.00', 10, '1765784019-nasi kabar.jpg', '2025-12-15 00:33:39', '2025-12-15 00:34:01'),
 (61, '-', 'edasd', '2123.00', 194, '1765784657-download.jpeg', '2025-12-15 00:42:42', '2025-12-15 00:44:17'),
-(62, 'sotong asli', 'stotng asli', '500000.00', 2, '1765785186-sotong asli.jpg', '2025-12-15 00:51:25', '2025-12-15 00:53:06');
+(62, 'sotong asli', 'stotng asli', '500000.00', 2, '1765785186-sotong asli.jpg', '2025-12-15 00:51:25', '2025-12-15 00:53:06'),
+(64, 'tadsad', 'efadsfsadasd', '1231.00', 90, '1766248097-logo1.png', '2025-12-20 09:25:42', '2025-12-20 09:28:17');
 
 -- --------------------------------------------------------
 
@@ -165,10 +165,10 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`id`, `name`, `email`, `password`, `foto`, `created_at`, `updated_at`) VALUES
-(4, 'admin3', 'admin3@gmail.com', '$2y$10$UAhOPX82qd0OYZSTqKgPbuIm3SXsSdxxaWRCKhFs5KDpstQAtaQYS', '1765777460-3c313710-2aab-479a-9cf1-8c6613469ecf-removebg-preview.png', '2025-12-14 22:44:21', '2025-12-19 18:19:55'),
+(4, 'admin3', 'admin3@gmail.com', '$2y$10$KZO0OlPn5lkMeIW94CzMw.Om/W/p9AOIJG9sBvrykjE72.7hswsJC', '1765777460-3c313710-2aab-479a-9cf1-8c6613469ecf-removebg-preview.png', '2025-12-14 22:44:21', '2025-12-20 09:32:13'),
 (7, 'WISNU', 'wisnu@gmail.com', '$2y$10$oKcnlvVxADfTI1LJxfJIV.hXKMb4xqeI29bslwly7y4qIHOwfG86C', '1765784188-26.png', '2025-12-15 00:36:28', '2025-12-15 00:36:28'),
 (8, 'siti', 'siti@gmail.com', '$2y$10$HDWcWT0koDMgnLGNPSQLvOOj/hYx6gx.eEOo1i0B.sReTXj4q.o0S', '1765785317-siti.jpg', '2025-12-15 00:55:17', '2025-12-15 00:58:17'),
-(9, 'admin99', 'admin99@gmail.com', '$2y$10$E.oZS9WdcVEcZKflulTsR.XpcZny8Hp0EJbZb/zssMyhuXHv29UNm', '1766193549-admin1.jpg', '2025-12-19 18:19:09', '2025-12-19 18:19:09');
+(10, 'jimmy', 'jimmy@gmail.com', '$2y$10$R0Jyu299TDSuiH4Xe8cDleuDyjyM8Rt7qjr/kDmlEiafG69ijJbYq', '1766248178-download.jpeg', '2025-12-20 09:29:38', '2025-12-20 09:29:38');
 
 --
 -- Indexes for dumped tables
@@ -219,7 +219,7 @@ ALTER TABLE `failed_jobs`
 -- AUTO_INCREMENT untuk tabel `menu`
 --
 ALTER TABLE `menu`
-  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=64;
+  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=65;
 
 --
 -- AUTO_INCREMENT untuk tabel `migrations`
@@ -231,7 +231,7 @@ ALTER TABLE `migrations`
 -- AUTO_INCREMENT untuk tabel `users`
 --
 ALTER TABLE `users`
-  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=10;
+  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
